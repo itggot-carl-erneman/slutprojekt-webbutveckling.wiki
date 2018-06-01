@@ -1,5 +1,11 @@
 #Utveklingsdagbok
 
+#2018-06-02
+## Vad har jag gjort idag
+* Jag har gjort färdigt mitt projekt så långt som jag han med. Fått menyn att fungera. Implementerat google maps i hemsidan och sist så har jag anpassat för både desktop och mobilt.
+##Vad var svårt idag
+* Jag har jobbat under tidspress och har behövt fortsätta med den felsökning som jag inte lyckats lösa tidigare
+
 #2018-05-25
 ## Vad har jag gjort idag
 * Idag har jag implementerat materialize och förändrat vissa delar i min design då jag insåg att vissa grejer inte skulle funka
